@@ -168,14 +168,7 @@ public class Quiz extends JFrame implements ActionListener {
         next.setForeground(Color.WHITE);
         next.addActionListener(this);
         add(next);
-
-        // lifeline = new JButton("50-50 Lifeline");
-        // lifeline.setBounds(930, 485, 200, 40);
-        // lifeline.setFont(new Font("Segoe UI", Font.PLAIN, 22));
-        // lifeline.setBackground(new Color(0xF97316));
-        // lifeline.setForeground(Color.WHITE);
-        // lifeline.addActionListener(this);
-        // add(lifeline);
+        
         submit = new JButton("Submit");
         submit.setBounds(930, 540, 200, 40);
         submit.setFont(new Font("Segoe UI", Font.BOLD, 20));
@@ -230,16 +223,7 @@ public class Quiz extends JFrame implements ActionListener {
 
             count++;
             start(count);
-        } // else if (ae.getSource() == lifeline) {
-        //     if (count == 2 || count == 4 || count == 6 || count == 8 || count == 9) {
-        //         opt2.setEnabled(false);
-        //         opt3.setEnabled(false);
-        //     } else {
-        //         opt1.setEnabled(false);
-        //         opt4.setEnabled(false);
-        //     }
-        //     lifeline.setEnabled(false);
-        // } 
+        }
         else if (ae.getSource() == submit) {
             saveAnswer();
             finishQuiz();
