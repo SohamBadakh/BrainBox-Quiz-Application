@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.executorMap": {
+        "java": "Set-Location '$dir'; javac -d '..\\..' '.\\login.java' '.\\rules.java' '.\\Quiz.java' '.\\Score.java'; if ($LASTEXITCODE -eq 0) { java -cp '..\\..' 'quiz.application.login' }"
+    }
+}
