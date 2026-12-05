@@ -10,14 +10,7 @@ A desktop quiz application built with Java Swing and AWT. The user logs in with 
 - Score screen with Play Again and Exit options
 
 ## Screenshots
-
-| Login | Rules |
-|---|---|
-| ![Login](screenshots/login.png) | ![Rules](screenshots/rules.png) |
-
-| Quiz | Score |
-|---|---|
-| ![Quiz](screenshots/quiz.png) | ![Score](screenshots/score.png) |
+Login , Rules , Quiz , Score 
 
 ## Technologies Used
 - Java
